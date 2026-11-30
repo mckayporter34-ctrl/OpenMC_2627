@@ -23,3 +23,13 @@ particle_restart*.h5
 
 # Temporary Office files
 ~$*
+
+# OpenMC generated XML files
+materials.xml
+geometry.xml
+settings.xml
+tallies.xml
+plots.xml
+
+# OpenMC generated plots
+plot_*.png

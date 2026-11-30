@@ -1,0 +1,10 @@
+# Jupyter Notebook Checkpoints
+**/.opynb_checkpoints/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Temporary Files
+*.opynb~

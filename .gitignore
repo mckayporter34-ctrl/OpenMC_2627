@@ -1,10 +1,25 @@
-# Jupyter Notebook Checkpoints
-**/.opynb_checkpoints/
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb~
 
-# Python Cache Files
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
 
-# Jupyter Temporary Files
-*.opynb~
+# Generated simulation outputs
+outputs/
+statepoint.*.h5
+summary.h5
+tallies.out
+tracks*.h5
+particle_restart*.h5
+
+# Generated figures
+**/figures/generated/
+
+# Generated spreadsheets
+**/spreadsheets/generated/
+
+# Temporary Office files
+~$*

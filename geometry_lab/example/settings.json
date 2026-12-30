@@ -1,0 +1,13 @@
+{
+  "mass_mg": 100,
+  "assay": "reference",
+  "density": 2.0,
+  "radial": 2,
+  "threads": 4,
+  "seed": null,
+  "initial": 10000,
+  "particles": 250,
+  "helium_seed": 110007,
+  "helium_particles": 20000,
+  "tolerance_pct": 2.0
+}

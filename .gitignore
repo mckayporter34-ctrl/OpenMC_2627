@@ -33,3 +33,18 @@ plots.xml
 
 # OpenMC generated plots
 plot_*.png
+
+# Local OpenMC data and report builds
+.DS_Store
+/he_runs/
+/HeliumBenchmark/*.zip
+/HeliumBenchmark/step5_results/
+/HeliumBenchmark/boundary10_results/
+/HeliumBenchmark/baseline_results/*
+!/HeliumBenchmark/baseline_results/convergence.csv
+/HeliumBenchmark/matrix_results/*
+!/HeliumBenchmark/matrix_results/metrics.csv
+!/HeliumBenchmark/matrix_results/sections.csv
+!/HeliumBenchmark/matrix_results/gains.csv
+!/HeliumBenchmark/matrix_results/intervals.csv
+!/HeliumBenchmark/matrix_results/sensitivity.csv

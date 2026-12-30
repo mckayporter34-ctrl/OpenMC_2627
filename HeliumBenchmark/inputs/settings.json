@@ -1,0 +1,248 @@
+{
+  "version": "0.15.3",
+  "chain": "7810731bcb28b623c85a0c83e9dc6d6fe0c084d7404dd0587cb0163667d4f6dd",
+  "xs": "2789cb61537a56a14b555ca97f439ed14896bd6db9bfe6460e066db3c96843db",
+  "fit": "53ad4c0e1630cd48a9470e924a8f16f7af7802d743230fc49846151ab6302df1",
+  "rate": 624178297792543.8,
+  "radius": 10.0,
+  "source_cm": 1.5,
+  "isotopes": [
+    "Gd154",
+    "Gd155",
+    "Gd156",
+    "Gd157",
+    "Gd158",
+    "Gd160",
+    "Tb159",
+    "Tb160",
+    "Dy160",
+    "Dy161",
+    "Gd159",
+    "Gd161",
+    "Tb161",
+    "Dy162",
+    "other"
+  ],
+  "reactions": [
+    "(n,gamma)",
+    "(n,2n)",
+    "(n,3n)",
+    "(n,p)",
+    "(n,a)"
+  ],
+  "audit": {
+    "Gd154": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd153",
+        "(n,3n)": "Gd152",
+        "(n,gamma)": "Gd155",
+        "(n,p)": "Eu154",
+        "(n,a)": "Sm151"
+      }
+    },
+    "Gd155": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd154",
+        "(n,3n)": "Gd153",
+        "(n,gamma)": "Gd156",
+        "(n,p)": "Eu155",
+        "(n,a)": "Sm152"
+      }
+    },
+    "Gd156": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd155",
+        "(n,3n)": "Gd154",
+        "(n,gamma)": "Gd157",
+        "(n,p)": "Eu156",
+        "(n,a)": "Sm153"
+      }
+    },
+    "Gd157": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd156",
+        "(n,3n)": "Gd155",
+        "(n,gamma)": "Gd158",
+        "(n,p)": "Eu157",
+        "(n,a)": "Sm154"
+      }
+    },
+    "Gd158": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd157",
+        "(n,3n)": "Gd156",
+        "(n,gamma)": "Gd159",
+        "(n,p)": "Eu158",
+        "(n,a)": "Sm155"
+      }
+    },
+    "Gd160": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Gd159",
+        "(n,3n)": "Gd158",
+        "(n,gamma)": "Gd161",
+        "(n,p)": "Eu160",
+        "(n,a)": "Sm157"
+      }
+    },
+    "Tb159": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Tb158",
+        "(n,3n)": "Tb157",
+        "(n,gamma)": "Tb160",
+        "(n,p)": "Gd159",
+        "(n,a)": "Eu156"
+      }
+    },
+    "Tb160": {
+      "half_s": "6246720.0",
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Tb159",
+        "(n,3n)": "Tb158",
+        "(n,gamma)": "Tb161",
+        "(n,p)": "Gd160",
+        "(n,a)": "Eu157"
+      }
+    },
+    "Dy160": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Dy159",
+        "(n,3n)": "Dy158",
+        "(n,gamma)": "Dy161",
+        "(n,p)": "Tb160",
+        "(n,a)": "Gd157"
+      }
+    },
+    "Dy161": {
+      "half_s": null,
+      "in_transport": true,
+      "reactions": {
+        "(n,2n)": "Dy160",
+        "(n,3n)": "Dy159",
+        "(n,gamma)": "Dy162",
+        "(n,p)": "Tb161",
+        "(n,a)": "Gd158"
+      }
+    },
+    "Gd159": {
+      "half_s": "66524.4",
+      "in_transport": false,
+      "reactions": {}
+    },
+    "Gd161": {
+      "half_s": "219.6",
+      "in_transport": false,
+      "reactions": {}
+    },
+    "Tb161": {
+      "half_s": "596678.4",
+      "in_transport": false,
+      "reactions": {}
+    },
+    "Dy162": {
+      "half_s": null,
+      "in_transport": false,
+      "reactions": {
+        "(n,2n)": "Dy161",
+        "(n,3n)": "Dy160",
+        "(n,gamma)": "Dy163",
+        "(n,p)": "Tb162",
+        "(n,a)": "Gd159"
+      }
+    }
+  },
+  "times_h": [
+    0.0,
+    1.5,
+    3.0,
+    4.5,
+    6.0,
+    7.5,
+    9.0,
+    10.5,
+    12.0,
+    13.5,
+    15.0,
+    16.5,
+    18.0,
+    19.5,
+    21.0,
+    22.5,
+    24.0,
+    28.5,
+    33.0,
+    37.5,
+    42.0,
+    46.5,
+    51.0,
+    55.5,
+    60.0,
+    64.5,
+    69.0,
+    73.5,
+    78.0,
+    82.5,
+    87.0,
+    91.5,
+    96.0,
+    100.5,
+    105.0,
+    109.5,
+    114.0,
+    118.5,
+    123.0,
+    127.5,
+    132.0,
+    136.5,
+    141.0,
+    145.5,
+    150.0,
+    154.5,
+    159.0,
+    163.5,
+    168.0
+  ],
+  "args": {
+    "output": "runs",
+    "mass": [
+      200,
+      100,
+      50,
+      25
+    ],
+    "shape": [
+      "bed",
+      "shelves",
+      "washers",
+      "rings"
+    ],
+    "assay": null,
+    "seed": 240001,
+    "initial": 10000,
+    "particles": 250,
+    "threads": 4,
+    "radial": 2,
+    "density": 2.0,
+    "support": 0.01,
+    "frozen": false,
+    "debug": false
+  },
+  "original_fit_sha256": "7c38f8df0de6aacd8d311f19e2553f02fc24fb73c6acdb451b6f609f29d1d450"
+}

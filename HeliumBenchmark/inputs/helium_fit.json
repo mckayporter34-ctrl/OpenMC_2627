@@ -1,0 +1,122 @@
+{
+  "openmc_version": "0.15.3",
+  "cross_sections": "cross_sections.xml",
+  "water_radius_cm": 10.0,
+  "source_radius_cm": 1.5,
+  "reference_volume_cm3": 0.6283185307179585,
+  "surface_points": 256,
+  "batches": 50,
+  "particles_per_batch": 20000,
+  "basis_seed": 110003,
+  "validation_seed": 110007,
+  "source_group_order": [
+    "thermal",
+    "epithermal",
+    "fast_below_1_mev",
+    "above_1_mev"
+  ],
+  "tally_group_order": [
+    "thermal",
+    "epithermal",
+    "fast",
+    "above_1_mev"
+  ],
+  "response_per_cm2_per_source_neutron": [
+    [
+      0.2877162507275597,
+      0.11365675064973231,
+      0.024495621414976614,
+      0.0106021925679092
+    ],
+    [
+      0.0,
+      0.12331723159559498,
+      0.036830218269924546,
+      0.008514616041448436
+    ],
+    [
+      0.0,
+      0.0,
+      0.119127885057739,
+      0.14137972072613753
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.12371724194483723
+    ]
+  ],
+  "response_std_dev": [
+    [
+      0.0007153855628055503,
+      0.0005126310825462776,
+      0.00022908909458662098,
+      0.00015122780182497334
+    ],
+    [
+      0.0,
+      0.0003476748407728848,
+      0.00016211724722883626,
+      9.152855695051919e-05
+    ],
+    [
+      0.0,
+      0.0,
+      0.00031458698545247434,
+      0.00031053140629480483
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0002765347247624835
+    ]
+  ],
+  "source_rates_per_s": {
+    "thermal": 124323700283734.22,
+    "epithermal": 268086780325103.4,
+    "fast_below_1_mev": 115373369864708.8,
+    "above_1_mev": 116394447318997.28
+  },
+  "source_birth_probabilities": {
+    "thermal": 0.19917978680677442,
+    "epithermal": 0.42950352691404625,
+    "fast_below_1_mev": 0.18484040581471017,
+    "above_1_mev": 0.18647628046446907
+  },
+  "total_source_rate_per_s": 624178297792543.8,
+  "fast_tail_used_in_fit": true,
+  "tolerance_pct": 2.0,
+  "validation_within_tolerance": true,
+  "flux_comparison": {
+    "thermal": {
+      "target": 70300000000000.0,
+      "basis_prediction": 70300000000000.05,
+      "validation": 70678796718414.27,
+      "validation_std_dev": 285580986171.61053,
+      "validation_error_pct": 0.538828902438504
+    },
+    "epithermal": {
+      "target": 38300000000000.0,
+      "basis_prediction": 38299999999999.99,
+      "validation": 38355192985221.09,
+      "validation_std_dev": 132077649438.14778,
+      "validation_error_pct": 0.14410701102112178
+    },
+    "fast": {
+      "target": 30200000000000.0,
+      "basis_prediction": 30200000000000.0,
+      "validation": 30407742861956.2,
+      "validation_std_dev": 119876339376.21812,
+      "validation_error_pct": 0.6878902713781443
+    },
+    "above_1_mev": {
+      "target": 14400000000000.0,
+      "basis_prediction": 14399999999999.998,
+      "validation": 14583727871736.635,
+      "validation_std_dev": 96217656403.84436,
+      "validation_error_pct": 1.2758879981710658
+    }
+  }
+}
